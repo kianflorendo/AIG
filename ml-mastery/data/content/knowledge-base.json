@@ -1,0 +1,798 @@
+[
+    {
+        "keywords": [
+            "hello",
+            "hi",
+            "hey",
+            "greetings",
+            "good morning",
+            "good afternoon",
+            "good evening",
+            "what's up",
+            "sup"
+        ],
+        "question": "Greeting",
+        "answer": "Hey there! 👋 I'm Cirby, your AI learning buddy! Ask me anything about Machine Learning, AI, neural networks, or any topic covered on ML Mastery. Let's learn together! 🚀"
+    },
+    {
+        "keywords": [
+            "who are you",
+            "what are you",
+            "your name",
+            "cirby",
+            "about you",
+            "tell me about yourself",
+            "what can you do"
+        ],
+        "question": "Who is Cirby?",
+        "answer": "I'm Cirby, your friendly AI tutor for ML Mastery! 🤖 I help you learn about Machine Learning, AI, neural networks, and data science. I can answer questions about all the topics on ML Mastery — from basics to advanced concepts like GANs and Transformers. Just ask away! ✨"
+    },
+    {
+        "keywords": [
+            "what is ml mastery",
+            "about ml mastery",
+            "this website",
+            "this platform",
+            "what is this site",
+            "what does ml mastery teach"
+        ],
+        "question": "What is ML Mastery?",
+        "answer": "ML Mastery is an interactive platform that teaches Machine Learning and Artificial Intelligence concepts! 🎓 It covers the building blocks of AI, the Five Big Ideas, the ML Pipeline, and offers 12 hands-on interactive demos where you can code and experiment with real ML algorithms right in your browser. The platform makes learning AI fun and accessible! 🚀"
+    },
+    {
+        "keywords": [
+            "what is ai",
+            "artificial intelligence",
+            "define ai",
+            "explain ai",
+            "what does ai mean"
+        ],
+        "question": "What is Artificial Intelligence?",
+        "answer": "Artificial Intelligence (AI) is the field of computer science focused on creating systems that perform tasks requiring human intelligence 🧠. This includes learning from data, recognizing patterns, understanding language, making decisions, and perceiving the visual world. AI is the broad umbrella including Machine Learning, Deep Learning, and Natural Language Processing!"
+    },
+    {
+        "keywords": [
+            "what is machine learning",
+            "what is ml",
+            "define machine learning",
+            "explain machine learning",
+            "how does machine learning work"
+        ],
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a subset of AI where algorithms learn patterns from data without explicit programming! 📊 Instead of writing rules by hand, you feed data into an algorithm and it figures out patterns on its own. Three main types:\n\n• **Supervised Learning** — learns from labeled examples (spam detection)\n• **Unsupervised Learning** — finds hidden patterns in unlabeled data (customer segmentation)\n• **Reinforcement Learning** — learns by trial and error with rewards (game-playing AI)\n\nIt powers recommendations, voice assistants, self-driving cars, and more! 🚀"
+    },
+    {
+        "keywords": [
+            "what is deep learning",
+            "deep learning",
+            "define deep learning",
+            "explain deep learning",
+            "deep neural network"
+        ],
+        "question": "What is Deep Learning?",
+        "answer": "Deep Learning is a subset of Machine Learning using layered neural networks mimicking the brain's structure 🧠. The 'deep' refers to multiple hidden layers that progressively extract higher-level features — early layers detect edges, middle layers detect shapes, deeper layers detect complex objects.\n\nDeep Learning powers image recognition, language translation, speech synthesis, and generative AI! 🔥"
+    },
+    {
+        "keywords": [
+            "what is neural network",
+            "neural network",
+            "neural networks",
+            "how neural networks work",
+            "explain neural network",
+            "neurons in ai"
+        ],
+        "question": "What are Neural Networks?",
+        "answer": "Neural Networks are computing systems inspired by biological neural networks! 🧠 They consist of interconnected nodes in layers:\n\n• **Input Layer** — receives raw data\n• **Hidden Layers** — process and transform data through weighted connections\n• **Output Layer** — produces the final prediction\n\nEach connection has a weight adjusted during training via backpropagation. The network learns by minimizing error between predictions and actual results. On ML Mastery, the Neural Networks demo lets you build and train one from scratch with custom hidden layers! ⚡"
+    },
+    {
+        "keywords": [
+            "neural network demo",
+            "build neural network",
+            "train neural network",
+            "neural network playground",
+            "neural network interactive"
+        ],
+        "question": "What does the Neural Networks demo do?",
+        "answer": "The Neural Networks demo on ML Mastery lets you build and train a neural network from scratch! 🧠 You can:\n\n• **Add/remove hidden layers** and adjust neurons per layer\n• **Set learning rate** to control training speed\n• **Watch training in real-time** with live loss curves\n• **Visualize the architecture** as an SVG diagram showing all connections\n• **Train on XOR data** — a classic non-linear problem\n\nIt uses TensorFlow.js to run entirely in your browser. Try adjusting the architecture and see how it affects learning! 🎓"
+    },
+    {
+        "keywords": [
+            "computer vision",
+            "cv",
+            "image recognition",
+            "object detection",
+            "what is computer vision",
+            "image classification"
+        ],
+        "question": "What is Computer Vision?",
+        "answer": "Computer Vision teaches computers to 'see' and interpret visual data! 👁️ Key applications:\n\n• **Image Classification** — identifying what's in a picture\n• **Object Detection** — finding and locating objects\n• **Face Recognition** — identifying people from facial features\n• **Medical Imaging** — diagnosing diseases from X-rays/MRIs\n• **Self-driving Cars** — understanding road scenes\n\nConvolutional Neural Networks (CNNs) are the main architecture powering modern computer vision! 📸"
+    },
+    {
+        "keywords": [
+            "nlp",
+            "natural language processing",
+            "what is nlp",
+            "text processing",
+            "language ai",
+            "understand language",
+            "language model"
+        ],
+        "question": "What is Natural Language Processing (NLP)?",
+        "answer": "NLP helps computers understand, interpret, and generate human language! 💬 Key tasks:\n\n• **Sentiment Analysis** — detecting emotions in text\n• **Machine Translation** — translating between languages\n• **Text Summarization** — condensing long documents\n• **Named Entity Recognition** — identifying people, places, organizations\n• **Chatbots & Virtual Assistants** — conversational AI (like me! 😊)\n\nModern NLP is powered by Transformer architectures — the basis for GPT, BERT, and Gemini! 🚀"
+    },
+    {
+        "keywords": [
+            "reinforcement learning",
+            "rl",
+            "what is reinforcement learning",
+            "reward",
+            "agent",
+            "trial and error",
+            "q-learning"
+        ],
+        "question": "What is Reinforcement Learning?",
+        "answer": "Reinforcement Learning (RL) is where agents learn optimal actions through trial, error, and rewards! 🎮 The process:\n\n1. The **Agent** takes an action in the **Environment**\n2. The environment returns a **Reward** (positive or negative)\n3. The agent updates its **Policy** to maximize future rewards\n\nExamples: AlphaGo, game-playing AI, robotic control. Key algorithms: Q-Learning, Deep Q-Networks (DQN), PPO. On ML Mastery, the RL demo lets you train an agent on a 5×5 grid to find the goal while avoiding obstacles! 🏆"
+    },
+    {
+        "keywords": [
+            "rl demo",
+            "reinforcement learning demo",
+            "grid world",
+            "q learning demo",
+            "train agent"
+        ],
+        "question": "What does the RL demo do?",
+        "answer": "The Reinforcement Learning demo lets you train a Q-Learning agent on a 5×5 grid world! 🎮\n\n• The agent (🤖) starts at a position and must reach the **Goal** (⭐)\n• Avoid **Obstacles** and **Pits** that give negative rewards\n• Watch the agent learn episode by episode\n• Visualize the **Q-value arrows** showing the best action per cell\n• Adjust **learning rate, discount factor, and exploration rate**\n• Use **Fast Forward** to speed up training\n\nOver time, the agent discovers the optimal path through trial and error! 🏆"
+    },
+    {
+        "keywords": [
+            "five big ideas",
+            "big ideas of ai",
+            "5 big ideas",
+            "ai4k12",
+            "perception",
+            "representation",
+            "reasoning"
+        ],
+        "question": "What are the Five Big Ideas of AI?",
+        "answer": "The Five Big Ideas of AI are a framework for understanding core AI concepts! 🌟\n\n1. **Perception** — Computers perceive the world using sensors. Computer vision and audio processing allow machines to 'see' and 'hear'.\n2. **Representation** — Agents maintain representations of the world and use them for reasoning. Data structures, knowledge graphs, and embeddings.\n3. **Learning** — Computers learn from data. ML algorithms find patterns in vast datasets to make predictions.\n4. **Interaction** — Intelligent agents interact naturally with humans through NLP, chatbots, and gesture recognition.\n5. **Societal Impact** — AI impacts society in both positive and negative ways. Ethics, bias, and future of work are critical.\n\nML Mastery features a beautiful horizontal-scroll section exploring each idea! 🧠"
+    },
+    {
+        "keywords": [
+            "perception",
+            "sensors",
+            "perceive",
+            "computer see",
+            "computer hear",
+            "big idea 1"
+        ],
+        "question": "What is Perception in AI?",
+        "answer": "Perception is the first Big Idea of AI! 👁️ It's about how computers perceive the world using sensors. Computer vision allows machines to 'see' images and video, while audio processing lets them 'hear' sounds and speech. Examples include facial recognition, object detection in self-driving cars, and speech recognition in virtual assistants. Perception is the gateway through which AI systems gather information about the world around them! 🌍"
+    },
+    {
+        "keywords": [
+            "representation",
+            "reasoning",
+            "knowledge graph",
+            "data structure",
+            "big idea 2",
+            "embeddings"
+        ],
+        "question": "What is Representation & Reasoning in AI?",
+        "answer": "Representation & Reasoning is the second Big Idea of AI! 🧩 AI agents maintain internal representations of the world and use them to reason and make decisions. Key concepts:\n\n• **Data Structures** — organizing information efficiently\n• **Knowledge Graphs** — connecting related concepts\n• **Embeddings** — representing words, images, or entities as vectors\n• **Logical Reasoning** — drawing conclusions from known facts\n\nThis is how AI systems 'understand' and 'think' about information! 🤔"
+    },
+    {
+        "keywords": [
+            "learning big idea",
+            "computers learn",
+            "learn from data",
+            "big idea 3"
+        ],
+        "question": "What is the Learning Big Idea?",
+        "answer": "Learning is the third Big Idea of AI! 📚 It's about how computers can learn from data. Machine learning algorithms find patterns in vast datasets to make predictions and decisions. This encompasses:\n\n• **Supervised Learning** — learning from labeled examples\n• **Unsupervised Learning** — discovering hidden patterns\n• **Reinforcement Learning** — learning from trial and error\n• **Transfer Learning** — applying knowledge from one task to another\n\nThe quality and quantity of data is crucial — better data leads to better learning! 🎯"
+    },
+    {
+        "keywords": [
+            "interaction",
+            "human interaction",
+            "natural interaction",
+            "big idea 4",
+            "human ai"
+        ],
+        "question": "What is Human Interaction in AI?",
+        "answer": "Human Interaction is the fourth Big Idea of AI! 🤝 It's about how intelligent agents interact naturally with humans. Key technologies:\n\n• **Natural Language Processing** — understanding and generating text\n• **Chatbots** — conversational AI assistants (like me!)\n• **Gesture Recognition** — interpreting body language\n• **Speech Synthesis** — generating human-like speech\n• **Recommendation Systems** — personalized suggestions\n\nThe goal is making AI systems feel natural and intuitive to use! 💬"
+    },
+    {
+        "keywords": [
+            "societal impact",
+            "ai society",
+            "big idea 5",
+            "ai impact",
+            "future of ai"
+        ],
+        "question": "What is AI's Societal Impact?",
+        "answer": "Societal Impact is the fifth Big Idea of AI! 🌍 AI affects society in both positive and negative ways:\n\n**Positive:** Healthcare diagnostics, climate modeling, accessibility tools, scientific discovery, education\n**Negative:** Job displacement, algorithmic bias, deepfakes, privacy concerns, surveillance\n\n**Critical considerations:**\n• Ethics and responsible AI development\n• Bias in training data and algorithms\n• Transparency and explainability\n• The future of work and education\n\nAs AI practitioners, we must build systems that benefit everyone! ⚖️"
+    },
+    {
+        "keywords": [
+            "ml pipeline",
+            "machine learning pipeline",
+            "ml workflow",
+            "steps in ml",
+            "how to build ml model",
+            "machine learning process"
+        ],
+        "question": "What is the ML Pipeline?",
+        "answer": "The ML Pipeline is the end-to-end workflow for building an ML model! 🔧 Six key steps:\n\n1. **Data Collection** — Gather raw data from APIs, databases, sensors\n2. **Preprocessing** — Clean, normalize, and transform data into usable format\n3. **Model Selection** — Choose the right algorithm (Regression, CNN, Transformer)\n4. **Training** — Feed data into the model to learn patterns via backpropagation\n5. **Evaluation** — Test on unseen data using Accuracy, Precision, Recall, F1-Score, RMSE\n6. **Deployment** — Serve via APIs, monitor for drift, and scale\n\nOn ML Mastery, you can click each stage to learn more! It's an iterative process — you often loop back! 🔄"
+    },
+    {
+        "keywords": [
+            "data collection",
+            "collect data",
+            "gather data",
+            "data sources",
+            "how to get data"
+        ],
+        "question": "What is Data Collection?",
+        "answer": "Data Collection is step 1 of the ML Pipeline — gathering raw data! 📥 Sources include:\n\n• **APIs** — pulling from web services\n• **Databases** — SQL, NoSQL queries\n• **Web Scraping** — extracting from websites\n• **Sensors & IoT** — real-time device data\n• **Public Datasets** — Kaggle, UCI ML Repository\n\nGolden rule: garbage in, garbage out! Quality and quantity of data is the biggest factor in model success. 🎯"
+    },
+    {
+        "keywords": [
+            "preprocessing",
+            "data processing",
+            "data cleaning",
+            "clean data",
+            "missing values",
+            "normalization",
+            "data wrangling"
+        ],
+        "question": "What is Data Preprocessing?",
+        "answer": "Preprocessing is step 2 — cleaning and transforming raw data! 🧹 Key tasks:\n\n• **Handling Missing Values** — impute or remove incomplete records\n• **Removing Duplicates** — eliminate redundant data\n• **Normalization/Standardization** — scale features to common range\n• **Encoding Categorical Data** — convert labels to numbers\n• **Outlier Detection** — handle extreme values\n\nThis takes 60-80% of a data scientist's time but is crucial for good models! ✨"
+    },
+    {
+        "keywords": [
+            "model selection",
+            "choose algorithm",
+            "which algorithm",
+            "pick model",
+            "algorithm selection"
+        ],
+        "question": "How do you select an ML model?",
+        "answer": "Model Selection is step 3 — choosing the right algorithm! 🎯 It depends on your problem type:\n\n• **Classification** → Logistic Regression, Random Forest, SVM, Neural Networks\n• **Regression** → Linear Regression, Decision Trees, Gradient Boosting\n• **Clustering** → K-Means, DBSCAN, Hierarchical\n• **Sequence Data** → RNNs, LSTMs, Transformers\n• **Image Data** → CNNs (ConvNets)\n• **Text/NLP** → Transformers, BERT, GPT\n• **Generation** → GANs, VAEs, Diffusion Models\n\nConsider dataset size, feature types, interpretability needs, and computational resources! 🧠"
+    },
+    {
+        "keywords": [
+            "model training",
+            "train model",
+            "training",
+            "backpropagation",
+            "gradient descent",
+            "how to train"
+        ],
+        "question": "What is Model Training?",
+        "answer": "Model Training is step 4 — feeding data so the model learns patterns! 🏋️ How it works:\n\n1. **Initialize** with random weights\n2. **Forward Pass** — data flows through to produce predictions\n3. **Calculate Loss** — compare predictions to actual values\n4. **Backpropagation** — calculate how to adjust weights to reduce error\n5. **Update Weights** — use optimizer (SGD, Adam) to adjust\n6. **Repeat** — iterate for multiple epochs until convergence\n\nKey considerations: learning rate, batch size, epochs, avoiding overfitting! 📈"
+    },
+    {
+        "keywords": [
+            "evaluation",
+            "model evaluation",
+            "accuracy",
+            "precision",
+            "recall",
+            "f1 score",
+            "confusion matrix",
+            "metrics"
+        ],
+        "question": "How do you evaluate ML models?",
+        "answer": "Model Evaluation is step 5 — measuring performance on unseen data! 📊 Key metrics:\n\n• **Accuracy** — % correct predictions (good for balanced datasets)\n• **Precision** — of positive predictions, how many were correct?\n• **Recall** — of actual positives, how many were found?\n• **F1-Score** — harmonic mean of precision and recall\n• **RMSE** — Root Mean Squared Error (regression)\n• **Confusion Matrix** — visualizes true/false positives/negatives\n• **AUC-ROC** — classification across thresholds\n\nAlways evaluate on a test set the model never saw! Use cross-validation for reliability. 🎯"
+    },
+    {
+        "keywords": [
+            "deployment",
+            "deploy model",
+            "production",
+            "serving",
+            "api",
+            "model deployment"
+        ],
+        "question": "What is Model Deployment?",
+        "answer": "Deployment is step 6 — putting your model into production! 🚀 Key aspects:\n\n• **Serving** — expose via REST APIs (Flask, FastAPI) or cloud (AWS SageMaker, GCP Vertex AI)\n• **Monitoring** — track performance over time for data drift\n• **Scaling** — handle traffic with load balancing and auto-scaling\n• **CI/CD** — automate retraining and redeployment\n• **A/B Testing** — compare new vs existing models\n\nThis is where MLOps comes in! ML Mastery has a full MLOps demo to explore. ⚙️"
+    },
+    {
+        "keywords": [
+            "supervised learning",
+            "classification",
+            "regression",
+            "labeled data",
+            "what is supervised learning"
+        ],
+        "question": "What is Supervised Learning?",
+        "answer": "Supervised Learning is the most common ML type — models learn from labeled data! 🏷️\n\n**Two main types:**\n• **Classification** — predicting categories (spam/not spam, cat/dog)\n• **Regression** — predicting continuous values (house prices, temperature)\n\n**Popular algorithms:** Linear/Logistic Regression, Decision Trees, Random Forests, SVM, KNN, Neural Networks\n\nOn ML Mastery, the Supervised Learning demo trains a neural network on the Iris dataset using TensorFlow.js, with real-time loss curves! 📋"
+    },
+    {
+        "keywords": [
+            "supervised learning demo",
+            "iris dataset",
+            "iris classification",
+            "train classifier"
+        ],
+        "question": "What does the Supervised Learning demo do?",
+        "answer": "The Supervised Learning demo trains a neural network to classify Iris flowers! 🌸\n\n• Uses the classic **Iris dataset** (sepal/petal length & width → species)\n• Builds a model with TensorFlow.js right in your browser\n• Shows **real-time training loss curves** using Recharts\n• Trains over multiple epochs with visible accuracy improvements\n• Demonstrates the full supervised learning workflow: load data → train → evaluate\n\nIt's a great introduction to how classification models learn from labeled examples! 📊"
+    },
+    {
+        "keywords": [
+            "unsupervised learning",
+            "clustering",
+            "k-means",
+            "dbscan",
+            "unlabeled data",
+            "what is unsupervised learning"
+        ],
+        "question": "What is Unsupervised Learning?",
+        "answer": "Unsupervised Learning finds hidden patterns in unlabeled data! 🔍\n\n**Main types:**\n• **Clustering** — grouping similar data (K-Means, DBSCAN)\n• **Dimensionality Reduction** — compressing data (PCA, t-SNE)\n• **Anomaly Detection** — finding unusual points\n• **Association Rules** — discovering relationships\n\n**Uses:** customer segmentation, recommendations, fraud detection, gene analysis. On ML Mastery, the demo lets you run K-Means clustering with adjustable K and visualize clusters in a scatter plot! 🌐"
+    },
+    {
+        "keywords": [
+            "unsupervised learning demo",
+            "k-means demo",
+            "clustering demo",
+            "cluster visualization"
+        ],
+        "question": "What does the Unsupervised Learning demo do?",
+        "answer": "The Unsupervised Learning demo visualizes K-Means clustering in action! 🔍\n\n• Generates random data with 3 natural clusters + noise\n• **Adjust K** (2-6) with a slider to see how cluster count changes results\n• Visualizes clusters in a **color-coded scatter plot**\n• Shows **centroids** as star markers\n• **Regenerate data** to try different distributions\n• K-Means converges automatically\n\nGreat for understanding how unsupervised algorithms discover structure without labels! 🎯"
+    },
+    {
+        "keywords": [
+            "cnn",
+            "convolutional neural network",
+            "convolution",
+            "image processing",
+            "pooling",
+            "filters",
+            "what is cnn"
+        ],
+        "question": "What are CNNs?",
+        "answer": "Convolutional Neural Networks (CNNs) are specialized for processing images! 🖼️ Key components:\n\n• **Convolutional Layers** — apply learnable filters to detect features (edges, textures)\n• **Pooling Layers** — reduce spatial dimensions (max/average pooling)\n• **Fully Connected Layers** — combine features for classification\n\nEarly layers detect edges, middle layers detect shapes, deep layers recognize objects. Famous architectures: LeNet, AlexNet, VGG, ResNet, Inception. CNNs power image classification, object detection, and medical imaging! 📸"
+    },
+    {
+        "keywords": [
+            "cnn demo",
+            "convolution demo",
+            "kernel",
+            "filter demo",
+            "edge detection",
+            "image filter"
+        ],
+        "question": "What does the CNN demo do?",
+        "answer": "The CNN demo lets you apply convolution filters interactively! 🖼️\n\n• Start with a random 8×8 grayscale grid (simulating an image)\n• **Edit the 3×3 kernel** values directly\n• Apply convolution and see the **output feature map**\n• Load **preset kernels**: Edge Detection, Sharpen, Box Blur, Identity\n• Visualize how each kernel transforms the input\n\nThis teaches the core concept behind CNNs — how filters slide across images to extract features like edges, corners, and textures! 🔬"
+    },
+    {
+        "keywords": [
+            "transformer",
+            "transformers",
+            "attention mechanism",
+            "self-attention",
+            "what is transformer",
+            "gpt",
+            "bert"
+        ],
+        "question": "What are Transformers?",
+        "answer": "Transformers are the revolutionary architecture behind modern AI! ⚡ Introduced in 'Attention Is All You Need' (2017), they use **self-attention** to process all input simultaneously.\n\n• **Self-Attention** — each token attends to every other token\n• **Multi-Head Attention** — multiple attention patterns in parallel\n• **Positional Encoding** — adds position info explicitly\n• **Encoder-Decoder** — encoder understands, decoder generates\n\nPowers GPT, BERT, Vision Transformers, and Gemini. ML Mastery's Transformer demo visualizes the attention matrix with an interactive heatmap! 🌟"
+    },
+    {
+        "keywords": [
+            "transformer demo",
+            "attention demo",
+            "attention matrix",
+            "attention heatmap",
+            "self attention visualization"
+        ],
+        "question": "What does the Transformer demo do?",
+        "answer": "The Transformer demo visualizes the self-attention mechanism! ⚡\n\n• Enter any sentence and see it **tokenized** into words\n• Computes **Q·K^T / √d_k → softmax** attention scores\n• Displays an interactive **attention heatmap** (Query vs Key)\n• Hover cells to see exact attention weights between any two words\n• Resize adapts automatically to sentence length\n• Uses TensorFlow.js for real matrix computations\n\nThis demonstrates the core mechanism behind Transformers — how words attend to each other! 🔥"
+    },
+    {
+        "keywords": [
+            "gan",
+            "gans",
+            "generative adversarial network",
+            "generator",
+            "discriminator",
+            "what is gan"
+        ],
+        "question": "What are GANs?",
+        "answer": "GANs are a framework for generating realistic data! 🎨 Two networks compete:\n\n• **Generator** — creates fake data trying to fool the discriminator\n• **Discriminator** — tries to distinguish real from fake\n\nThey train together: the generator improves at creating realistic fakes, the discriminator gets better at detecting them. Eventually, fakes become indistinguishable!\n\n**Applications:** photorealistic faces (StyleGAN), image super-resolution, art/style transfer, data augmentation, drug discovery. ML Mastery's GAN demo shows distribution matching in real-time! 🖌️"
+    },
+    {
+        "keywords": [
+            "gan demo",
+            "gan training",
+            "distribution matching",
+            "generator training",
+            "adversarial demo"
+        ],
+        "question": "What does the GAN demo do?",
+        "answer": "The GAN demo simulates distribution matching in real-time! 🎨\n\n• **Green curve** = Real Data distribution (target, mean=2)\n• **Red curve** = Fake Data from Generator (starts at mean=-2)\n• Watch the Generator learn to match the real distribution\n• **Train button** runs 50 epochs of simulated training\n• Generator mean and std gradually converge to real values\n• Visualize epoch-by-epoch how the fake distribution shifts\n\nThis illustrates the core GAN concept — the generator learning to produce data indistinguishable from real data! 🔄"
+    },
+    {
+        "keywords": [
+            "rnn",
+            "recurrent neural network",
+            "sequence",
+            "lstm",
+            "time series",
+            "what is rnn"
+        ],
+        "question": "What are RNNs?",
+        "answer": "Recurrent Neural Networks (RNNs) are designed for sequential data! 📝 Unlike regular neural networks, RNNs have **memory** — they maintain a hidden state that carries information from previous steps.\n\n• **Vanilla RNN** — basic recurrence, suffers from vanishing gradients\n• **LSTM** — Long Short-Term Memory, uses gates to remember/forget\n• **GRU** — Gated Recurrent Unit, simplified LSTM\n\n**Applications:** text generation, speech recognition, time series prediction, music composition. ML Mastery's RNN demo lets you train a character-level text generator! 🧠"
+    },
+    {
+        "keywords": [
+            "rnn demo",
+            "text generation",
+            "character level",
+            "sequence generation",
+            "recurrent demo"
+        ],
+        "question": "What does the RNN demo do?",
+        "answer": "The RNN demo trains a character-level text generator! 📝\n\n• Enter seed text and watch the RNN generate continuations\n• Simulates **hidden state propagation** through the sequence\n• Uses **sigmoid** and **tanh** activations\n• Adjust **temperature** to control randomness (low=conservative, high=creative)\n• Built with TensorFlow.js\n\nThis demonstrates how RNNs process sequences one step at a time, using hidden states to maintain context! 🎓"
+    },
+    {
+        "keywords": [
+            "mlops",
+            "ml operations",
+            "model monitoring",
+            "ci cd",
+            "machine learning operations",
+            "devops for ml"
+        ],
+        "question": "What is MLOps?",
+        "answer": "MLOps applies DevOps practices to machine learning! ⚙️ It covers the entire lifecycle after model training:\n\n• **Version Control** — tracking model and data versions with Git\n• **CI/CD Pipelines** — automating training, testing, and deployment\n• **Model Registry** — storing and managing model artifacts\n• **Monitoring** — tracking accuracy, latency, and data drift in production\n• **A/B Testing** — comparing model versions\n• **Scaling** — handling production traffic\n\nML Mastery's MLOps demo simulates a full deployment pipeline with drift detection! 🚀"
+    },
+    {
+        "keywords": [
+            "mlops demo",
+            "deployment simulation",
+            "drift detection",
+            "pipeline demo",
+            "monitoring demo"
+        ],
+        "question": "What does the MLOps demo do?",
+        "answer": "The MLOps demo simulates a real ML deployment pipeline! ⚙️\n\n• **Production Monitoring** — watch model accuracy and latency over time\n• **Data Drift Detection** — alerts when incoming data distribution changes\n• **CI/CD Pipeline** — trigger automated retraining and redeployment\n• **Health Dashboard** — status indicators (healthy/degraded/critical)\n• Simulates real production scenarios with live metrics\n\nGreat for understanding what happens AFTER you train a model — the operational side of ML! 📊"
+    },
+    {
+        "keywords": [
+            "linear algebra",
+            "matrix",
+            "matrices",
+            "vector",
+            "linear algebra for ml",
+            "dot product",
+            "eigenvalue"
+        ],
+        "question": "Why is Linear Algebra important for ML?",
+        "answer": "Linear Algebra is the mathematical backbone of ML! 📐\n\n• **Vectors** — represent data points and embeddings\n• **Matrices** — represent datasets and weight parameters\n• **Matrix Multiplication** — core operation in neural networks (inputs × weights)\n• **Dot Products** — similarity measures and attention\n• **Eigenvalues/Eigenvectors** — power PCA for dimensionality reduction\n• **Tensor Operations** — higher-dimensional matrices in deep learning\n\nEvery neural network forward pass is matrix multiplications + non-linear activations! 🧮"
+    },
+    {
+        "keywords": [
+            "linear algebra demo",
+            "matrix calculator",
+            "matrix operations",
+            "matrix multiply",
+            "determinant",
+            "inverse matrix",
+            "eigenvalue calculator"
+        ],
+        "question": "What does the Linear Algebra demo do?",
+        "answer": "The Linear Algebra demo is an interactive matrix calculator! 📐\n\n• Edit two **2×2 matrices** (A and B) directly\n• Perform operations: **A+B, A×B (dot product)**\n• Single-matrix ops: **Transpose, Determinant, Inverse, Eigenvalues**\n• Results displayed instantly with formatted output\n• Uses **math.js** for computations\n• Handles errors gracefully (singular matrices, etc.)\n\nPerfect for understanding the matrix operations that underpin every neural network! 🧮"
+    },
+    {
+        "keywords": [
+            "statistics",
+            "probability",
+            "distribution",
+            "bayes",
+            "stats for ml",
+            "normal distribution",
+            "gaussian"
+        ],
+        "question": "Why are Statistics important for ML?",
+        "answer": "Statistics provides the theoretical foundation for ML! 📈 Key concepts:\n\n• **Probability Distributions** — Normal, Exponential, Poisson model data patterns\n• **Bayes' Theorem** — foundation of probabilistic ML\n• **Hypothesis Testing** — validate statistical significance\n• **Descriptive Stats** — mean, median, variance, standard deviation\n• **Correlation** — measure variable relationships\n• **Bias-Variance Tradeoff** — balance underfitting vs overfitting\n\nML Mastery's Probability demo lets you visualize and interact with these distributions! 🎯"
+    },
+    {
+        "keywords": [
+            "probability demo",
+            "distribution demo",
+            "normal distribution demo",
+            "exponential",
+            "poisson",
+            "pdf"
+        ],
+        "question": "What does the Probability demo do?",
+        "answer": "The Probability demo lets you explore statistical distributions interactively! 📊\n\n• Choose from **Normal (Gaussian), Exponential, or Poisson** distributions\n• Adjust parameters with sliders: **mean (μ), std dev (σ), rate (λ)**\n• Watch the **Probability Density Function (PDF)** update in real-time\n• Beautiful area chart visualization\n• Uses **jstat** library for precise calculations\n\nGreat for building intuition about how distributions shape data and probability! 🎓"
+    },
+    {
+        "keywords": [
+            "python",
+            "python for ml",
+            "python machine learning",
+            "pandas",
+            "numpy",
+            "scikit-learn"
+        ],
+        "question": "Why is Python used for ML?",
+        "answer": "Python is the #1 language for ML and Data Science! 🐍\n\n• **Rich Ecosystem** — NumPy, Pandas, Matplotlib/Seaborn\n• **ML Libraries** — Scikit-learn, TensorFlow, PyTorch, XGBoost\n• **Easy Syntax** — focus on the algorithm, not the language\n• **Community** — massive tutorials and open-source projects\n• **Jupyter Notebooks** — interactive experimentation\n\nML Mastery includes an interactive Python demo running Pyodide — a full Python environment in your browser with NumPy pre-loaded! 💻"
+    },
+    {
+        "keywords": [
+            "python demo",
+            "python playground",
+            "code editor",
+            "run python",
+            "pyodide",
+            "numpy demo"
+        ],
+        "question": "What does the Python demo do?",
+        "answer": "The Python for ML demo gives you a full Python environment in your browser! 🐍\n\n• **Monaco code editor** (same as VS Code) with syntax highlighting\n• **NumPy pre-loaded** — run matrix operations, random arrays, dot products\n• **Execute code** and see output in a terminal panel\n• Default example: create random matrices, calculate means, matrix multiplication\n• **Powered by Pyodide** — real Python running via WebAssembly\n• Reset code or clear output anytime\n\nNo installation needed — practice Python and NumPy right in your browser! 💻"
+    },
+    {
+        "keywords": [
+            "overfitting",
+            "underfitting",
+            "bias variance",
+            "generalization",
+            "regularization"
+        ],
+        "question": "What is Overfitting and Underfitting?",
+        "answer": "The two main pitfalls in ML training! ⚖️\n\n**Overfitting** (High Variance):\n• Model memorizes training data including noise\n• Great on training, poor on new data\n• Fix: more data, regularization (L1/L2), dropout, early stopping\n\n**Underfitting** (High Bias):\n• Model too simple to capture patterns\n• Poor on both training and test data\n• Fix: more features, complex model, longer training\n\nThe **bias-variance tradeoff** is about finding the sweet spot! 🎯"
+    },
+    {
+        "keywords": [
+            "ethics",
+            "bias",
+            "fairness",
+            "ai ethics",
+            "responsible ai",
+            "ai bias"
+        ],
+        "question": "What about AI Ethics?",
+        "answer": "AI Ethics is one of the Five Big Ideas and critical in modern AI! ⚖️\n\n**Concerns:** bias in data/algorithms, fairness, transparency (explainability), privacy, job displacement, deepfakes\n\n**Best practices:**\n• Use diverse, representative training data\n• Audit models for bias regularly\n• Implement human oversight for critical decisions\n• Follow responsible AI frameworks\n\nAs AI practitioners, it's our responsibility to build systems that benefit everyone! 🌍"
+    },
+    {
+        "keywords": [
+            "demos",
+            "interactive demos",
+            "try",
+            "practice",
+            "hands on",
+            "experiment",
+            "learn by doing",
+            "playground"
+        ],
+        "question": "What demos does ML Mastery offer?",
+        "answer": "ML Mastery offers 12 interactive demos! 🎮\n\n**Foundations:** 🐍 Python for ML • 📐 Linear Algebra • 📊 Statistics & Probability\n\n**Core ML:** 🏷️ Supervised Learning (Iris) • 🔍 Unsupervised Learning (K-Means) • 🧠 Neural Networks\n\n**Advanced:** 🖼️ CNNs (Convolution Filters) • 📝 RNNs (Text Generation) • ⚡ Transformers (Attention) • 🎮 Reinforcement Learning (Grid World) • 🎨 GANs (Distribution Matching) • ⚙️ MLOps (Pipeline Sim)\n\nAll run in your browser with no setup needed! 🚀"
+    },
+    {
+        "keywords": [
+            "feature engineering",
+            "features",
+            "feature selection",
+            "feature extraction",
+            "create features"
+        ],
+        "question": "What is Feature Engineering?",
+        "answer": "Feature Engineering is the art of selecting and creating informative input variables! 🎨\n\n• **Feature Selection** — choosing relevant features, removing noise\n• **Feature Creation** — combining features (e.g., age from birthdate)\n• **Dimensionality Reduction** — PCA, t-SNE to reduce features while preserving info\n• **Encoding** — transforming text/dates/categories to numbers\n\nGreat feature engineering can make a simple model outperform a complex one! It's the secret weapon of experienced data scientists. 🏆"
+    },
+    {
+        "keywords": [
+            "activation function",
+            "relu",
+            "sigmoid",
+            "tanh",
+            "softmax",
+            "activation"
+        ],
+        "question": "What are Activation Functions?",
+        "answer": "Activation functions add non-linearity to neural networks — without them, the network would just be linear regression! ⚡\n\n• **ReLU** (Rectified Linear Unit) — max(0, x). Most popular, fast, avoids vanishing gradients\n• **Sigmoid** — squashes output to (0,1). Used in binary classification\n• **Tanh** — squashes to (-1,1). Zero-centered, used in RNNs\n• **Softmax** — converts outputs to probabilities summing to 1. Used in multi-class classification\n• **Leaky ReLU** — allows small negative values to fix 'dying ReLU' problem\n\nChoosing the right activation function matters for training stability! 🧠"
+    },
+    {
+        "keywords": [
+            "loss function",
+            "cost function",
+            "mse",
+            "cross entropy",
+            "loss"
+        ],
+        "question": "What are Loss Functions?",
+        "answer": "Loss functions measure how wrong your model's predictions are! 📉 The model trains to minimize this value.\n\n• **MSE** (Mean Squared Error) — average squared difference, used for regression\n• **MAE** (Mean Absolute Error) — average absolute difference, less sensitive to outliers\n• **Binary Cross-Entropy** — for binary classification (spam/not spam)\n• **Categorical Cross-Entropy** — for multi-class classification\n• **Huber Loss** — combines MSE and MAE advantages\n\nThe choice of loss function depends on your problem type and data characteristics! 🎯"
+    },
+    {
+        "keywords": [
+            "optimizer",
+            "sgd",
+            "adam",
+            "gradient descent",
+            "learning rate",
+            "optimizer algorithm"
+        ],
+        "question": "What are Optimizers?",
+        "answer": "Optimizers control how the model updates weights during training! ⚙️\n\n• **SGD** (Stochastic Gradient Descent) — simple, good with momentum\n• **Adam** — adaptive learning rates, most popular default choice\n• **RMSprop** — adaptive, good for RNNs\n• **AdaGrad** — adapts learning rate per parameter\n• **Learning Rate** — how big each step is (too high = diverge, too low = slow)\n\n**Learning rate scheduling:** start high, reduce over time for fine-tuning. Adam with lr=0.001 is a great starting point for most problems! 📈"
+    },
+    {
+        "keywords": [
+            "epoch",
+            "batch",
+            "batch size",
+            "iteration",
+            "training loop"
+        ],
+        "question": "What are Epochs and Batches?",
+        "answer": "Key training loop concepts! 🔄\n\n• **Epoch** — one complete pass through the entire training dataset\n• **Batch** — a subset of data processed together at once\n• **Batch Size** — number of samples per batch (common: 32, 64, 128)\n• **Iteration** — one batch processed = one weight update\n\n**Example:** 1000 samples, batch size 100 → 10 iterations per epoch\n\n**Trade-offs:**\n• Large batch = faster, more stable gradients, more memory\n• Small batch = noisier gradients but better generalization\n• Typical training: 10-100+ epochs depending on convergence! 📊"
+    },
+    {
+        "keywords": [
+            "transfer learning",
+            "pretrained",
+            "fine tuning",
+            "pretrained model"
+        ],
+        "question": "What is Transfer Learning?",
+        "answer": "Transfer Learning reuses knowledge from one task on another! 🔄\n\n**How it works:**\n1. Start with a model **pre-trained** on a large dataset (e.g., ImageNet)\n2. **Freeze** early layers (they detect general features like edges)\n3. **Fine-tune** later layers on your specific, smaller dataset\n\n**Why it's powerful:**\n• Requires much less data than training from scratch\n• Trains much faster\n• Often achieves better results\n\n**Examples:** Using BERT for sentiment analysis, using ResNet for medical imaging, using GPT for specific writing styles. It's how most modern AI applications are built! 🚀"
+    },
+    {
+        "keywords": [
+            "data augmentation",
+            "augment",
+            "training data",
+            "more data"
+        ],
+        "question": "What is Data Augmentation?",
+        "answer": "Data Augmentation artificially increases training data by applying transformations! 📸\n\n**For Images:**\n• Rotation, flipping, cropping\n• Brightness/contrast changes\n• Adding noise\n• Random erasing\n\n**For Text:**\n• Synonym replacement\n• Back-translation\n• Random insertion/deletion\n\n**For Audio:**\n• Speed changes, pitch shifting\n• Adding background noise\n\n**Benefits:** reduces overfitting, improves generalization, compensates for small datasets. It's like getting free training data! 🎯"
+    },
+    {
+        "keywords": [
+            "cross validation",
+            "k fold",
+            "validation set",
+            "train test split"
+        ],
+        "question": "What is Cross-Validation?",
+        "answer": "Cross-Validation gives more reliable performance estimates! 📊\n\n**K-Fold Cross-Validation:**\n1. Split data into K equal folds (commonly K=5 or K=10)\n2. Train on K-1 folds, validate on the remaining 1\n3. Repeat K times, each fold serving as validation once\n4. Average the K results for final score\n\n**Why use it:**\n• More reliable than a single train/test split\n• Every data point gets used for both training and validation\n• Detects overfitting better\n\n**Other variants:** Stratified K-Fold (preserves class balance), Leave-One-Out, Time Series Split! 🎯"
+    },
+    {
+        "keywords": [
+            "random forest",
+            "decision tree",
+            "ensemble",
+            "bagging",
+            "boosting",
+            "xgboost"
+        ],
+        "question": "What are Ensemble Methods?",
+        "answer": "Ensemble methods combine multiple models for better predictions! 🌲\n\n**Bagging (Bootstrap Aggregating):**\n• **Random Forest** — many decision trees trained on random subsets\n• Each tree votes, majority wins\n• Reduces overfitting\n\n**Boosting:**\n• **XGBoost, AdaBoost, Gradient Boosting** — sequential models\n• Each new model focuses on errors of previous ones\n• Often wins ML competitions!\n\n**Why ensembles work:** diverse models make different errors that cancel out. A forest of weak trees becomes a strong predictor! 🏆"
+    },
+    {
+        "keywords": [
+            "gradient vanishing",
+            "vanishing gradient",
+            "exploding gradient",
+            "gradient problem"
+        ],
+        "question": "What is the Vanishing Gradient Problem?",
+        "answer": "The Vanishing Gradient Problem occurs in deep networks during backpropagation! 📉\n\n**The Problem:** Gradients become extremely small as they propagate backward through many layers, making early layers learn very slowly or not at all.\n\n**Causes:** Repeated multiplication by small values (sigmoid/tanh outputs)\n\n**Solutions:**\n• **ReLU activation** — gradients don't shrink for positive values\n• **Residual connections** (ResNet) — skip connections bypass layers\n• **Batch Normalization** — normalizes layer outputs\n• **LSTM/GRU** — gates control gradient flow in RNNs\n• **Proper initialization** — He or Xavier initialization\n\nThis was one of the biggest breakthroughs in enabling deep learning! 🧠"
+    },
+    {
+        "keywords": [
+            "regularization",
+            "l1",
+            "l2",
+            "dropout",
+            "prevent overfitting",
+            "lasso",
+            "ridge"
+        ],
+        "question": "What is Regularization?",
+        "answer": "Regularization techniques prevent overfitting! 🛡️\n\n• **L1 (Lasso)** — adds absolute weight values to loss. Encourages sparsity (some weights → 0)\n• **L2 (Ridge)** — adds squared weight values to loss. Keeps weights small\n• **Dropout** — randomly drops neurons during training (typically 20-50%)\n• **Early Stopping** — stop training when validation loss stops improving\n• **Batch Normalization** — normalizes layer inputs, has mild regularization effect\n• **Data Augmentation** — increases effective training set size\n\nAll these add constraints that force the model to learn general patterns, not memorize noise! 🎯"
+    },
+    {
+        "keywords": [
+            "tensorflow",
+            "pytorch",
+            "keras",
+            "framework",
+            "ml framework",
+            "deep learning framework"
+        ],
+        "question": "TensorFlow vs PyTorch?",
+        "answer": "The two most popular deep learning frameworks! ⚔️\n\n**TensorFlow (Google):**\n• Production-ready with TensorFlow Serving\n• TensorFlow.js for browser ML (used in ML Mastery demos!)\n• TensorFlow Lite for mobile\n• Keras as high-level API\n\n**PyTorch (Meta):**\n• Pythonic, intuitive API\n• Dynamic computation graphs\n• Dominant in research\n• Growing in production (TorchServe)\n\n**Which to choose:** PyTorch for research/learning, TensorFlow for production/deployment. Both are excellent! ML Mastery uses TensorFlow.js to run models directly in the browser. 🚀"
+    },
+    {
+        "keywords": [
+            "attention",
+            "attention is all you need",
+            "query key value",
+            "qkv",
+            "multi head"
+        ],
+        "question": "How does Attention work?",
+        "answer": "Attention is the mechanism that powers Transformers! 🎯\n\n**The formula:** Attention(Q,K,V) = softmax(Q·K^T / √d_k) · V\n\n• **Query (Q)** — what am I looking for?\n• **Key (K)** — what do I contain?\n• **Value (V)** — what information do I have?\n\n**Process:**\n1. Compute similarity between Query and all Keys (dot product)\n2. Scale by √d_k to prevent exploding values\n3. Apply softmax for probability distribution\n4. Multiply by Values to get weighted output\n\n**Multi-Head:** run multiple attention computations in parallel for richer representations. Try the Transformer demo to see this visualized! ⚡"
+    },
+    {
+        "keywords": [
+            "embedding",
+            "word embedding",
+            "word2vec",
+            "vector representation",
+            "word vector"
+        ],
+        "question": "What are Embeddings?",
+        "answer": "Embeddings convert discrete items (words, categories) into dense vectors! 📊\n\n• **Word2Vec** — maps words to vectors where similar words are close together\n• **GloVe** — global vectors from co-occurrence statistics\n• **BERT Embeddings** — contextual embeddings that change based on sentence\n\n**Key insight:** 'king' - 'man' + 'woman' ≈ 'queen' (vector arithmetic captures meaning!)\n\n**Uses:**\n• Words → fixed-size vectors for NLP\n• Products → vectors for recommendations\n• Users → vectors for personalization\n\nEmbeddings are how AI represents meaning as numbers! 🧮"
+    },
+    {
+        "keywords": [
+            "backpropagation",
+            "backprop",
+            "chain rule",
+            "gradient calculation",
+            "how neural networks learn"
+        ],
+        "question": "How does Backpropagation work?",
+        "answer": "Backpropagation is how neural networks learn from errors! 🔄\n\n**Steps:**\n1. **Forward Pass** — input flows through network to produce prediction\n2. **Calculate Loss** — measure error between prediction and target\n3. **Backward Pass** — calculate gradient of loss with respect to each weight using the **chain rule**\n4. **Update Weights** — adjust weights in the direction that reduces loss\n\n**Chain Rule:** ∂Loss/∂w = ∂Loss/∂output × ∂output/∂hidden × ∂hidden/∂w\n\nGradients flow backward from output to input, telling each layer how to adjust. This is computed efficiently in one backward pass! 📈"
+    },
+    {
+        "keywords": [
+            "data drift",
+            "model drift",
+            "concept drift",
+            "monitoring",
+            "model degradation"
+        ],
+        "question": "What is Data Drift?",
+        "answer": "Data Drift occurs when the distribution of incoming data changes over time! 📉\n\n**Types:**\n• **Data Drift** — input features distribution changes\n• **Concept Drift** — relationship between features and target changes\n• **Prediction Drift** — model output distribution shifts\n\n**Examples:** Customer behavior changes post-pandemic, seasonal patterns, new product categories\n\n**Detection:** Monitor feature distributions, prediction confidence, accuracy over time\n\n**Solution:** Retrain on recent data, set up automated retraining pipelines (MLOps!)\n\nML Mastery's MLOps demo includes a drift detection simulation! 📊"
+    },
+    {
+        "keywords": [
+            "thank you",
+            "thanks",
+            "thx",
+            "appreciate",
+            "helpful"
+        ],
+        "question": "Thank you!",
+        "answer": "You're welcome! 😊 I'm always here to help on your ML journey. Keep exploring, keep experimenting — every expert was once a beginner! 🌟 Happy learning! 🚀"
+    },
+    {
+        "keywords": [
+            "bye",
+            "goodbye",
+            "see you",
+            "later",
+            "gotta go"
+        ],
+        "question": "Goodbye",
+        "answer": "Bye for now! 👋 I'm always here whenever you want to learn more about ML and AI. Keep up the great work! See you next time! 🌟"
+    },
+    {
+        "keywords": [
+            "help",
+            "what can i ask",
+            "topics",
+            "what do you know",
+            "capabilities"
+        ],
+        "question": "What can I ask about?",
+        "answer": "I can help you with tons of ML and AI topics! 🎓 Here's what I know best:\n\n• **Concepts** — AI, ML, Deep Learning, Neural Networks, CNNs, RNNs, Transformers, GANs, RL\n• **ML Pipeline** — Data Collection, Preprocessing, Model Selection, Training, Evaluation, Deployment\n• **Five Big Ideas** — Perception, Representation, Learning, Interaction, Societal Impact\n• **Math Foundations** — Linear Algebra, Statistics, Probability\n• **Techniques** — Overfitting, Regularization, Transfer Learning, Embeddings, Attention\n• **Tools** — Python, TensorFlow, PyTorch, NumPy\n• **ML Mastery Demos** — all 12 interactive demos explained\n\nJust ask away! 🚀"
+    },
+    {
+        "keywords": [
+            "how to start",
+            "beginner",
+            "where to begin",
+            "getting started",
+            "new to ml",
+            "learn ml",
+            "start learning"
+        ],
+        "question": "How should I start learning ML?",
+        "answer": "Great question! Here's a recommended learning path on ML Mastery! 🎓\n\n**Step 1 — Foundations:**\n• Start with the 'What is AI' section for core concepts\n• Try the Python demo to practice coding\n• Explore Linear Algebra and Probability demos\n\n**Step 2 — Core ML:**\n• Learn the ML Pipeline (all 6 steps)\n• Try Supervised Learning (Iris classification)\n• Experiment with Unsupervised Learning (K-Means)\n• Build a Neural Network from scratch\n\n**Step 3 — Advanced:**\n• Explore CNNs, RNNs, Transformers\n• Try GANs and Reinforcement Learning\n• Learn about MLOps for production\n\n**Step 4 — Big Picture:**\n• Read the Five Big Ideas of AI\n• Consider AI Ethics and Societal Impact\n\nTake it one step at a time — you've got this! 🚀"
+    }
+]
