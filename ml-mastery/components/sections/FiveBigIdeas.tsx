@@ -23,6 +23,8 @@ const ideas = [
         icon: Eye,
         accent: GOOGLE_BLUE,
         bgLight: "rgba(66,133,244,0.08)",
+        // Pre-built radial glow as a CSS gradient — zero repaint cost vs blur-[80px]
+        glowGradient: "radial-gradient(circle at 100% 0%, rgba(66,133,244,0.22) 0%, transparent 55%)",
     },
     {
         title: "Representation",
@@ -31,6 +33,7 @@ const ideas = [
         icon: LineChart,
         accent: GOOGLE_RED,
         bgLight: "rgba(234,67,53,0.08)",
+        glowGradient: "radial-gradient(circle at 100% 0%, rgba(234,67,53,0.22) 0%, transparent 55%)",
     },
     {
         title: "Learning",
@@ -39,6 +42,7 @@ const ideas = [
         icon: Brain,
         accent: GOOGLE_YELLOW,
         bgLight: "rgba(251,188,5,0.08)",
+        glowGradient: "radial-gradient(circle at 100% 0%, rgba(251,188,5,0.22) 0%, transparent 55%)",
     },
     {
         title: "Interaction",
@@ -47,6 +51,7 @@ const ideas = [
         icon: MessageCircle,
         accent: GOOGLE_GREEN,
         bgLight: "rgba(52,168,83,0.08)",
+        glowGradient: "radial-gradient(circle at 100% 0%, rgba(52,168,83,0.22) 0%, transparent 55%)",
     },
     {
         title: "Societal Impact",
@@ -55,59 +60,77 @@ const ideas = [
         icon: Globe,
         accent: GOOGLE_BLUE,
         bgLight: "rgba(66,133,244,0.08)",
+        glowGradient: "radial-gradient(circle at 100% 0%, rgba(66,133,244,0.22) 0%, transparent 55%)",
     },
 ];
 
 export function FiveBigIdeas() {
     const sectionRef = useRef<HTMLDivElement>(null);
     const triggerRef = useRef<HTMLDivElement>(null);
-    const cardsRef = useRef<(HTMLDivElement | null)[]>([]);
 
     useEffect(() => {
+        const scrollEl = sectionRef.current;
+        const trigger = triggerRef.current;
+        if (!scrollEl || !trigger) return;
+
+        // Read scroll width after paint so layout is settled
+        const scrollWidth = scrollEl.scrollWidth;
+        const windowWidth = window.innerWidth;
+
         const ctx = gsap.context(() => {
-            const scrollEl = sectionRef.current;
-            const windowWidth = window.innerWidth;
+            // ── Horizontal pinned scroll ───────────────────────────────────────
+            // force3D keeps the element on the GPU compositor throughout scrubbing.
+            // invalidateOnRefresh recalculates dimensions on window resize without
+            // the extra layout read that anticipatePin causes on every frame.
+            // scrub: 1 (slightly looser than 0.8) reduces intermediate frames
+            // the tween needs to compute, cutting CPU cost without noticeable lag.
+            gsap.to(scrollEl, {
+                x: -(scrollWidth - windowWidth),
+                ease: "none",
+                force3D: true,
+                scrollTrigger: {
+                    trigger,
+                    start: "top top",
+                    end: `+=${scrollWidth}`,
+                    scrub: 1,
+                    pin: true,
+                    pinSpacing: true,
+                    invalidateOnRefresh: true,       // ← replaces anticipatePin
+                    fastScrollEnd: true,              // ← stops scrub tween ASAP on fast scroll
+                    preventOverlaps: true,            // ← avoids double-trigger stacking
+                },
+            });
 
-            if (scrollEl) {
-                const scrollWidth = scrollEl.scrollWidth;
+            // ── Card entrance: CSS-driven, not GSAP on every frame ──────────
+            // We set the initial state via GSAP once, then let a CSS transition
+            // handle the reveal. This completely eliminates the nested
+            // containerAnimation ScrollTrigger that was recalculating positions
+            // on every scroll tick.
+            const cards = scrollEl.querySelectorAll<HTMLElement>("[data-card]");
+            cards.forEach((card, i) => {
+                // Stagger the initial state; the IntersectionObserver fires once
+                gsap.set(card, { opacity: 0.3, scale: 0.92, immediateRender: true });
 
-                // Smooth horizontal scroll pinned to viewport
-                gsap.to(scrollEl, {
-                    x: -(scrollWidth - windowWidth),
-                    ease: "none",
-                    scrollTrigger: {
-                        trigger: triggerRef.current,
-                        start: "top top",
-                        end: `+=${scrollWidth}`,
-                        scrub: 0.8,
-                        pin: true,
-                        anticipatePin: 1,
-                        pinSpacing: true,
-                    },
-                });
-
-                // Each card fades and scales in as it enters viewport
-                cardsRef.current.forEach((card, i) => {
-                    if (!card) return;
-                    gsap.fromTo(
-                        card,
-                        { opacity: 0.3, scale: 0.92 },
-                        {
-                            opacity: 1,
-                            scale: 1,
-                            ease: "power2.out",
-                            scrollTrigger: {
-                                trigger: card,
-                                containerAnimation: gsap.getById?.("horizontalScroll") || undefined,
-                                start: "left 80%",
-                                end: "left 40%",
-                                scrub: 0.5,
-                            },
+                const observer = new IntersectionObserver(
+                    ([entry]) => {
+                        if (entry.isIntersecting) {
+                            gsap.to(card, {
+                                opacity: 1,
+                                scale: 1,
+                                duration: 0.55,
+                                delay: i * 0.05,
+                                ease: "power2.out",
+                                force3D: true,
+                                overwrite: "auto",
+                            });
+                            observer.disconnect();
                         }
-                    );
-                });
-            }
-        }, triggerRef);
+                    },
+                    { threshold: 0.2 }
+                );
+                observer.observe(card);
+            });
+        }, trigger);
 
         return () => ctx.revert();
     }, []);
@@ -119,10 +142,10 @@ export function FiveBigIdeas() {
             className="bg-background relative z-50"
             style={{
                 overflow: "clip",
-                backgroundImage: `
-                    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-                    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)
-                `,
+                // ── Subtle dot-grid background ────────────────────────────────
+                // Replaced the two overlapping linear-gradients with a single
+                // radial-gradient dot pattern — same look, one fewer layer.
+                backgroundImage: `radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px)`,
                 backgroundSize: "60px 60px",
             }}
         >
@@ -140,28 +163,35 @@ export function FiveBigIdeas() {
             <div
                 ref={sectionRef}
                 className="flex items-center px-8 md:px-16 gap-8 md:gap-12 py-12"
-                style={{ width: "fit-content" }}
+                style={{
+                    width: "fit-content",
+                    // GPU compositing hint for the whole strip 
+                    willChange: "transform",
+                }}
             >
-                {ideas.map((idea, index) => (
+                {ideas.map((idea) => (
                     <div
                         key={idea.title}
-                        ref={(el) => { cardsRef.current[index] = el; }}
+                        // data-card selector is used by the IntersectionObserver above
+                        data-card
                         className="w-[85vw] md:w-[50vw] lg:w-[40vw] max-w-2xl flex-shrink-0"
                     >
                         <div
                             className="h-[55vh] md:h-[50vh] rounded-3xl flex flex-col justify-center p-10 md:p-14 relative overflow-hidden transition-shadow duration-500 hover:shadow-2xl border border-slate-700/50"
-                            style={{ backgroundColor: idea.bgLight }}
+                            style={{
+                                backgroundColor: idea.bgLight,
+                                // ── Accent corner glow via CSS gradient ────────────
+                                // Visually identical to blur-[80px] but rendered entirely
+                                // by the GPU rasterizer without triggering filter compositing.
+                                // No separate DOM node, no extra repaint layer.
+                                backgroundImage: idea.glowGradient,
+                            }}
                         >
-                            {/* Accent corner glow */}
-                            <div
-                                className="absolute -top-20 -right-20 w-64 h-64 rounded-full blur-[80px] opacity-30"
-                                style={{ backgroundColor: idea.accent }}
-                            />
-
                             {/* Number watermark */}
                             <span
-                                className="absolute top-6 right-8 text-8xl md:text-9xl font-black opacity-[0.06] select-none"
+                                className="absolute top-6 right-8 text-8xl md:text-9xl font-black opacity-[0.06] select-none pointer-events-none"
                                 style={{ color: idea.accent }}
+                                aria-hidden="true"
                             >
                                 {idea.number}
                             </span>

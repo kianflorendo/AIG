@@ -1,17 +1,47 @@
-import { RNNDemo } from "@/components/demos/RNNDemo";
+import { Suspense, lazy } from "react";
+import {
+    SkeletonDemoPage,
+    SkeletonGoDeeper,
+    SkeletonDataCampTracks,
+} from "@/components/ui/skeletons";
+
+const RNNDemo = lazy(() =>
+    import("@/components/demos/RNNDemo").then((m) => ({ default: m.RNNDemo }))
+);
+const GoDeeper = lazy(() =>
+    import("@/components/demos/GoDeeper").then((m) => ({ default: m.GoDeeper }))
+);
+const DataCampTracks = lazy(() =>
+    import("@/components/demos/DataCampTracks").then((m) => ({ default: m.DataCampTracks }))
+);
 
 export default function RNNPage() {
     return (
         <div className="space-y-6">
-            <div className="border-b border-border/50 pb-4">
-                <h1 className="text-3xl font-bold tracking-tight">Recurrent Neural Networks (RNNs)</h1>
-                <p className="text-muted-foreground mt-2 max-w-2xl">
-                    Designed for sequential data like text, audio, and time series.
-                    Explore the internal gating mechanisms of an LSTM (Long Short-Term Memory) cell that allow it to remember or forget information.
-                </p>
+            <div className="border-b border-border/50 pb-6">
+                <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-6 items-start">
+                    <div className="space-y-2">
+                        <h1 className="text-3xl font-bold tracking-tight text-white">Recurrent Neural Networks (RNNs)</h1>
+                        <p className="text-muted-foreground max-w-2xl leading-relaxed">
+                            Designed for sequential data like text, audio, and time series.
+                            Explore the internal gating mechanisms of an LSTM (Long Short-Term Memory) cell that allow it to remember or forget information.
+                        </p>
+                    </div>
+                    <div className="flex justify-start lg:justify-end pt-1">
+                        <Suspense fallback={<SkeletonGoDeeper />}>
+                            <GoDeeper />
+                        </Suspense>
+                    </div>
+                </div>
             </div>
 
-            <RNNDemo />
+            <Suspense fallback={<SkeletonDemoPage />}>
+                <RNNDemo />
+            </Suspense>
+
+            <Suspense fallback={<SkeletonDataCampTracks />}>
+                <DataCampTracks demoSlug="rnn" />
+            </Suspense>
         </div>
     );
 }

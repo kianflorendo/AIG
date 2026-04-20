@@ -369,7 +369,11 @@ export function MLOpsDemo() {
                                     <CartesianGrid strokeDasharray="3 3" opacity={0.1} />
                                     <XAxis dataKey="time" type="number" domain={['dataMin', 'dataMax']} tick={false} />
                                     <YAxis domain={[0, 1]} tick={{ fontSize: 10 }} />
-                                    <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 11 }} />
+                                    <Tooltip 
+                                        contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(34, 197, 94, 0.5)', borderRadius: 8, fontSize: 11, color: '#fff' }}
+                                        itemStyle={{ color: '#fff' }}
+                                        labelStyle={{ color: '#fff' }}
+                                    />
                                     <Legend wrapperStyle={{ fontSize: 11 }} />
                                     <ReferenceLine y={driftThreshold} stroke="#ef4444" strokeDasharray="8 4" label={{ value: `Drift Threshold (${driftThreshold})`, position: "insideTopLeft", style: { fontSize: 10, fill: "#ef4444" } }} />
                                     <Line type="monotone" dataKey="accuracy" stroke="#22c55e" strokeWidth={2} dot={false} name="Accuracy" isAnimationActive={false} />
@@ -391,7 +395,11 @@ export function MLOpsDemo() {
                                         <CartesianGrid strokeDasharray="3 3" opacity={0.1} />
                                         <XAxis dataKey="time" tick={false} />
                                         <YAxis domain={['auto', 'auto']} tick={{ fontSize: 9 }} />
-                                        <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 11 }} />
+                                        <Tooltip 
+                                            contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(59, 130, 246, 0.5)', borderRadius: 8, fontSize: 11, color: '#fff' }}
+                                            itemStyle={{ color: '#fff' }}
+                                            labelStyle={{ color: '#fff' }}
+                                        />
                                         <Line type="monotone" dataKey="latency" stroke="#3b82f6" strokeWidth={2} dot={false} isAnimationActive={false} name="Latency" />
                                     </LineChart>
                                 </ResponsiveContainer>
@@ -407,7 +415,11 @@ export function MLOpsDemo() {
                                         <CartesianGrid strokeDasharray="3 3" opacity={0.1} />
                                         <XAxis dataKey="time" tick={false} />
                                         <YAxis domain={['auto', 'auto']} tick={{ fontSize: 9 }} />
-                                        <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 11 }} />
+                                        <Tooltip 
+                                            contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(168, 85, 247, 0.5)', borderRadius: 8, fontSize: 11, color: '#fff' }}
+                                            itemStyle={{ color: '#fff' }}
+                                            labelStyle={{ color: '#fff' }}
+                                        />
                                         <Line type="monotone" dataKey="throughput" stroke="#a855f7" strokeWidth={2} dot={false} isAnimationActive={false} name="Throughput" />
                                     </LineChart>
                                 </ResponsiveContainer>
@@ -427,7 +439,11 @@ export function MLOpsDemo() {
                                         <CartesianGrid strokeDasharray="3 3" opacity={0.1} />
                                         <XAxis dataKey="step" tick={{ fontSize: 10 }} />
                                         <YAxis domain={[0.8, 1]} tick={{ fontSize: 10 }} />
-                                        <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 11 }} />
+                                        <Tooltip 
+                                            contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(168, 85, 247, 0.5)', borderRadius: 8, fontSize: 11, color: '#fff' }}
+                                            itemStyle={{ color: '#fff' }}
+                                            labelStyle={{ color: '#fff' }}
+                                        />
                                         <Legend wrapperStyle={{ fontSize: 11 }} />
                                         <Line type="monotone" dataKey="modelA" stroke="#3b82f6" strokeWidth={2} dot={false} name={`${modelVersion} (A)`} isAnimationActive={false} />
                                         <Line type="monotone" dataKey="modelB" stroke="#22c55e" strokeWidth={2} dot={false} name="Candidate (B)" isAnimationActive={false} />

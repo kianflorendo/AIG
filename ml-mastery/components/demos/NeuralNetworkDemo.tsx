@@ -546,7 +546,11 @@ export function NeuralNetworkDemo() {
                                             <CartesianGrid strokeDasharray="3 3" opacity={0.12} />
                                             <XAxis dataKey="epoch" tick={{ fontSize: 10 }} />
                                             <YAxis domain={[0, 'auto']} tick={{ fontSize: 10 }} />
-                                            <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 12 }} />
+                                            <Tooltip 
+                                                contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(239, 68, 68, 0.5)', borderRadius: 8, fontSize: 12, color: '#fff' }}
+                                                itemStyle={{ color: '#fff' }}
+                                                labelStyle={{ color: '#fff' }}
+                                            />
                                             <Line type="monotone" dataKey="loss" stroke="#ef4444" strokeWidth={2} dot={false} isAnimationActive={false} name="Loss" />
                                         </LineChart>
                                     </ResponsiveContainer>
@@ -567,7 +571,11 @@ export function NeuralNetworkDemo() {
                                             <CartesianGrid strokeDasharray="3 3" opacity={0.12} />
                                             <XAxis dataKey="epoch" tick={{ fontSize: 10 }} />
                                             <YAxis domain={[0, 1]} tick={{ fontSize: 10 }} />
-                                            <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 12 }} />
+                                            <Tooltip 
+                                                contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(34, 197, 94, 0.5)', borderRadius: 8, fontSize: 12, color: '#fff' }}
+                                                itemStyle={{ color: '#fff' }}
+                                                labelStyle={{ color: '#fff' }}
+                                            />
                                             <Line type="monotone" dataKey="acc" stroke="#22c55e" strokeWidth={2} dot={false} isAnimationActive={false} name="Accuracy" />
                                         </LineChart>
                                     </ResponsiveContainer>

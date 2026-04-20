@@ -1,17 +1,47 @@
-import { CNNDemo } from "@/components/demos/CNNDemo";
+import { Suspense, lazy } from "react";
+import {
+    SkeletonDemoPage,
+    SkeletonGoDeeper,
+    SkeletonDataCampTracks,
+} from "@/components/ui/skeletons";
+
+const CNNDemo = lazy(() =>
+    import("@/components/demos/CNNDemo").then((m) => ({ default: m.CNNDemo }))
+);
+const GoDeeper = lazy(() =>
+    import("@/components/demos/GoDeeper").then((m) => ({ default: m.GoDeeper }))
+);
+const DataCampTracks = lazy(() =>
+    import("@/components/demos/DataCampTracks").then((m) => ({ default: m.DataCampTracks }))
+);
 
 export default function CNNPage() {
     return (
         <div className="space-y-6">
-            <div className="border-b border-border/50 pb-4">
-                <h1 className="text-3xl font-bold tracking-tight">Convolutional Neural Networks (CNNs)</h1>
-                <p className="text-muted-foreground mt-2 max-w-2xl">
-                    See how computers "see". Apply filters (kernels) to extract features like edges and patterns from images.
-                    This operation is the core building block of modern computer vision.
-                </p>
+            <div className="border-b border-border/50 pb-6">
+                <div className="grid grid-cols-1 lg:grid-cols-[1fr_auto] gap-6 items-start">
+                    <div className="space-y-2">
+                        <h1 className="text-3xl font-bold tracking-tight text-white">Convolutional Neural Networks (CNNs)</h1>
+                        <p className="text-muted-foreground max-w-2xl leading-relaxed">
+                            See how computers &quot;see&quot;. Apply filters (kernels) to extract features like edges and patterns from images.
+                            This operation is the core building block of modern computer vision.
+                        </p>
+                    </div>
+                    <div className="flex justify-start lg:justify-end pt-1">
+                        <Suspense fallback={<SkeletonGoDeeper />}>
+                            <GoDeeper />
+                        </Suspense>
+                    </div>
+                </div>
             </div>
 
-            <CNNDemo />
+            <Suspense fallback={<SkeletonDemoPage />}>
+                <CNNDemo />
+            </Suspense>
+
+            <Suspense fallback={<SkeletonDataCampTracks />}>
+                <DataCampTracks demoSlug="cnn" />
+            </Suspense>
         </div>
     );
 }

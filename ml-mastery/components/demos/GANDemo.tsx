@@ -379,7 +379,11 @@ export function GANDemo() {
                                     <XAxis dataKey="x" tick={{ fontSize: 10 }} />
                                     <YAxis yAxisId="pdf" tick={{ fontSize: 10 }} label={{ value: "Density", angle: -90, position: "insideLeft", style: { fontSize: 10 } }} />
                                     <YAxis yAxisId="disc" orientation="right" domain={[0, 1]} tick={{ fontSize: 10 }} label={{ value: "D(x)", angle: 90, position: "insideRight", style: { fontSize: 10 } }} />
-                                    <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 11 }} />
+                                    <Tooltip 
+                                        contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(59, 130, 246, 0.5)', borderRadius: 8, fontSize: 11, color: '#fff' }}
+                                        itemStyle={{ color: '#fff' }}
+                                        labelStyle={{ color: '#fff' }}
+                                    />
                                     <Legend wrapperStyle={{ fontSize: 11 }} />
                                     <Area yAxisId="pdf" type="monotone" dataKey="real" stroke="#22c55e" fill="#22c55e" fillOpacity={0.25} strokeWidth={2} name="Real Data" isAnimationActive={false} />
                                     <Area yAxisId="pdf" type="monotone" dataKey="fake" stroke="#ef4444" fill="#ef4444" fillOpacity={0.25} strokeWidth={2} name="Fake Data" isAnimationActive={false} />
@@ -402,7 +406,11 @@ export function GANDemo() {
                                             <CartesianGrid strokeDasharray="3 3" opacity={0.12} />
                                             <XAxis dataKey="step" tick={{ fontSize: 10 }} />
                                             <YAxis domain={[0, 'auto']} tick={{ fontSize: 10 }} />
-                                            <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 11 }} />
+                                            <Tooltip 
+                                                contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(168, 85, 247, 0.5)', borderRadius: 8, fontSize: 11, color: '#fff' }}
+                                                itemStyle={{ color: '#fff' }}
+                                                labelStyle={{ color: '#fff' }}
+                                            />
                                             <Line type="monotone" dataKey="klDiv" stroke="#a855f7" strokeWidth={2} dot={false} name="KL Div" isAnimationActive={false} />
                                         </LineChart>
                                     </ResponsiveContainer>
@@ -423,7 +431,11 @@ export function GANDemo() {
                                             <CartesianGrid strokeDasharray="3 3" opacity={0.12} />
                                             <XAxis dataKey="step" tick={{ fontSize: 10 }} />
                                             <YAxis domain={[0, 'auto']} tick={{ fontSize: 10 }} />
-                                            <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8, fontSize: 11 }} />
+                                            <Tooltip 
+                                                contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(239, 68, 68, 0.5)', borderRadius: 8, fontSize: 11, color: '#fff' }}
+                                                itemStyle={{ color: '#fff' }}
+                                                labelStyle={{ color: '#fff' }}
+                                            />
                                             <Line type="monotone" dataKey="genLoss" stroke="#ef4444" strokeWidth={2} dot={false} name="G Loss" isAnimationActive={false} />
                                         </LineChart>
                                     </ResponsiveContainer>

@@ -37,7 +37,7 @@ export function CTASection() {
 
 export function Footer() {
     return (
-        <footer className="bg-background border-t border-border/50 py-16">
+        <footer className="bg-background border-t border-border/50 pt-16 pb-44">
             <div className="container px-6 mx-auto">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                     {/* Brand */}
@@ -102,12 +102,13 @@ export function Footer() {
                     </div>
                 </div>
 
-                <div className="pt-8 border-t border-border/50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-                    <p>© 2026 ML / AI Mastery. All rights reserved.</p>
-                    <div className="flex gap-6">
+                <div className="pt-8 border-t border-border/50 w-full flex flex-col items-start gap-2 text-xs text-muted-foreground pb-8">
+                    <p>© 2026 Data and ML Department. All rights reserved.</p>
+                    <p className="ml-8">
                         <Link href="#" className="hover:text-foreground transition-colors">Privacy Policy</Link>
+                        <span className="mx-3">·</span>
                         <Link href="#" className="hover:text-foreground transition-colors">Terms of Service</Link>
-                    </div>
+                    </p>
                 </div>
             </div>
         </footer>

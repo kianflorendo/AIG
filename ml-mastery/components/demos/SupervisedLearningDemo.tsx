@@ -332,7 +332,12 @@ export function SupervisedLearningDemo() {
                                         type="number" dataKey="y" name={FEATURE_PAIR_LABELS[featurePair].y}
                                         label={{ value: FEATURE_PAIR_LABELS[featurePair].y, angle: -90, position: "insideLeft", style: { fontSize: 12 } }}
                                     />
-                                    <Tooltip cursor={{ strokeDasharray: '3 3' }} contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8 }} />
+                                    <Tooltip 
+                                        cursor={{ strokeDasharray: '3 3' }} 
+                                        contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(59, 130, 246, 0.5)', borderRadius: 8, color: '#fff' }}
+                                        itemStyle={{ color: '#fff' }}
+                                        labelStyle={{ color: '#fff' }}
+                                    />
                                     <Legend verticalAlign="top" />
                                     {SPECIES_LIST.map(species => (
                                         <Scatter
@@ -419,7 +424,11 @@ export function SupervisedLearningDemo() {
                                             <CartesianGrid strokeDasharray="3 3" opacity={0.15} />
                                             <XAxis dataKey="epoch" tick={{ fontSize: 11 }} />
                                             <YAxis domain={[0, 'auto']} tick={{ fontSize: 11 }} />
-                                            <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8 }} />
+                                            <Tooltip 
+                                                contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(239, 68, 68, 0.5)', borderRadius: 8, color: '#fff' }}
+                                                itemStyle={{ color: '#fff' }}
+                                                labelStyle={{ color: '#fff' }}
+                                            />
                                             <Line type="monotone" dataKey="loss" stroke="#ef4444" name="Loss" strokeWidth={2} dot={false} isAnimationActive={false} />
                                         </LineChart>
                                     </ResponsiveContainer>
@@ -442,7 +451,11 @@ export function SupervisedLearningDemo() {
                                             <CartesianGrid strokeDasharray="3 3" opacity={0.15} />
                                             <XAxis dataKey="epoch" tick={{ fontSize: 11 }} />
                                             <YAxis domain={[0, 1]} tick={{ fontSize: 11 }} />
-                                            <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8 }} />
+                                            <Tooltip 
+                                                contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(34, 197, 94, 0.5)', borderRadius: 8, color: '#fff' }}
+                                                itemStyle={{ color: '#fff' }}
+                                                labelStyle={{ color: '#fff' }}
+                                            />
                                             <Line type="monotone" dataKey="acc" stroke="#22c55e" name="Accuracy" strokeWidth={2} dot={false} isAnimationActive={false} />
                                         </LineChart>
                                     </ResponsiveContainer>

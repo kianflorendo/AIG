@@ -16,6 +16,11 @@ const robotoMono = Roboto_Mono({
 export const metadata: Metadata = {
   title: "ML / AI Mastery | Interactive AI Education",
   description: "Learn AI & Machine Learning with interactive visualizations and real-time demos.",
+  icons: {
+    icon: "/Data & ML.webp",
+    shortcut: "/Data & ML.webp",
+    apple: "/Data & ML.webp",
+  },
 };
 
 export default function RootLayout({

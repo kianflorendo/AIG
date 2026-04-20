@@ -29,7 +29,7 @@ export function Footer() {
                             <li><Link href="/demos" className="hover:text-primary transition-colors">Interactive Demos</Link></li>
                             <li><Link href="/paths" className="hover:text-primary transition-colors">Learning Paths</Link></li>
                             <li><Link href="/blog" className="hover:text-primary transition-colors">Blog</Link></li>
-                            <li><Link href="/pricing" className="hover:text-primary transition-colors">Pricing</Link></li>
+                            <li><Link href="/about" className="hover:text-primary transition-colors">About</Link></li>
                         </ul>
                     </div>
 
@@ -59,12 +59,13 @@ export function Footer() {
                     </div>
                 </div>
 
-                <div className="border-t border-border/50 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-                    <p>© 2026 ML / AI Mastery Inc. All rights reserved.</p>
-                    <div className="flex gap-8">
-                        <Link href="/privacy" className="hover:text-foreground">Privacy Policy</Link>
-                        <Link href="/terms" className="hover:text-foreground">Terms of Service</Link>
-                    </div>
+                <div className="border-t border-border/50 pt-8 w-full flex flex-col items-center gap-2 text-xs text-muted-foreground pb-8">
+                    <p className="text-center">© 2026 Data and ML Department. All rights reserved.</p>
+                    <p className="text-center">
+                        <Link href="/privacy" className="hover:text-foreground transition-colors">Privacy Policy</Link>
+                        <span className="mx-3">·</span>
+                        <Link href="/terms" className="hover:text-foreground transition-colors">Terms of Service</Link>
+                    </p>
                 </div>
             </div>
         </footer>

@@ -267,17 +267,7 @@ export function Hero() {
     const titleRef = useRef<HTMLHeadingElement>(null);
     const cirbyRef = useRef<HTMLDivElement>(null);
     const speechRef = useRef<HTMLDivElement>(null);
-    const [mousePos, setMousePos] = useState({ x: 0.5, y: 0.5 });
     const [introComplete, setIntroComplete] = useState(false);
-
-    const handleMouseMove = useCallback((e: React.MouseEvent) => {
-        const rect = containerRef.current?.getBoundingClientRect();
-        if (!rect) return;
-        setMousePos({
-            x: (e.clientX - rect.left) / rect.width,
-            y: (e.clientY - rect.top) / rect.height,
-        });
-    }, []);
 
     useEffect(() => {
         if (!textRef.current || !titleRef.current || !cirbyRef.current || !speechRef.current) return;
@@ -368,7 +358,6 @@ export function Hero() {
     // ── Perspective Grid ── //
     const PerspectiveGrid = () => {
         const canvasRef = useRef<HTMLCanvasElement>(null);
-        const animRef = useRef<number>(0);
 
         const draw = useCallback(() => {
             const canvas = canvasRef.current;
@@ -416,9 +405,8 @@ export function Hero() {
                 return 1 - Math.pow(1 - t, 1.6);
             };
 
-            // Animated glow phase
-            const phase = (performance.now() % 4000) / 4000;   // 0→1 over 4 seconds
-            const glowAlpha = 0.06 + 0.04 * Math.sin(phase * Math.PI * 2);
+            // Static glow
+            const glowAlpha = 0.08;
 
             ctx.clearRect(0, 0, w, h);
 
@@ -574,25 +562,21 @@ export function Hero() {
                 ctx.stroke();
             }
 
-            // Request next frame for the glow animation
-            animRef.current = requestAnimationFrame(draw);
         }, []);
 
         useEffect(() => {
             // Initial draw
-            animRef.current = requestAnimationFrame(draw);
+            draw();
 
             // Resize observer
             const canvas = canvasRef.current;
             if (!canvas) return;
             const ro = new ResizeObserver(() => {
-                cancelAnimationFrame(animRef.current);
-                animRef.current = requestAnimationFrame(draw);
+                requestAnimationFrame(draw);
             });
             ro.observe(canvas);
 
             return () => {
-                cancelAnimationFrame(animRef.current);
                 ro.disconnect();
             };
         }, [draw]);
@@ -609,7 +593,6 @@ export function Hero() {
     return (
         <section
             ref={containerRef}
-            onMouseMove={handleMouseMove}
             className="relative min-h-[100vh] flex items-center justify-center overflow-hidden bg-background"
         >
             {/* Perspective grid background */}
@@ -673,7 +656,7 @@ export function Hero() {
                     {/* Lower Section with text, buttons, and Sparky */}
                     <div className="relative w-full max-w-4xl mx-auto">
                         {/* Sparky Animated Character */}
-                        <div className="hero-fade absolute left-[-160px] md:left-[-260px] bottom-[-120px] md:bottom-[-180px] w-64 h-64 md:w-96 md:h-96 pointer-events-none z-10 flex items-center justify-center" style={{ opacity: 0 }}>
+                        <div className="hero-fade absolute left-[-160px] md:left-[-260px] bottom-[-120px] md:bottom-[-180px] w-64 h-64 md:w-96 md:h-96 pointer-events-none z-10 hidden md:flex items-center justify-center" style={{ opacity: 0 }}>
                             <video
                                 src="/Sparky Thinking.webm"
                                 autoPlay

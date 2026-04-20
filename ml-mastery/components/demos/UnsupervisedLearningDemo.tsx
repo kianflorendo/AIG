@@ -416,7 +416,9 @@ export function UnsupervisedLearningDemo() {
                                     <YAxis type="number" dataKey="y" name="Y" domain={[-5, 105]} tick={{ fontSize: 11 }} />
                                     <Tooltip
                                         cursor={{ strokeDasharray: '3 3' }}
-                                        contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8 }}
+                                        contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(59, 130, 246, 0.5)', borderRadius: 8, color: '#fff' }}
+                                        itemStyle={{ color: '#fff' }}
+                                        labelStyle={{ color: '#fff' }}
                                     />
                                     <Scatter name="Points" data={chartData}>
                                         {chartData.map((entry, index) => (
@@ -482,7 +484,11 @@ export function UnsupervisedLearningDemo() {
                                         <CartesianGrid strokeDasharray="3 3" opacity={0.15} />
                                         <XAxis dataKey="k" label={{ value: "K (Clusters)", position: "bottom", offset: 0, style: { fontSize: 11 } }} tick={{ fontSize: 11 }} />
                                         <YAxis label={{ value: "Inertia (WCSS)", angle: -90, position: "insideLeft", style: { fontSize: 11 } }} tick={{ fontSize: 11 }} />
-                                        <Tooltip contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)', borderRadius: 8 }} />
+                                        <Tooltip 
+                                            contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(59, 130, 246, 0.5)', borderRadius: 8, color: '#fff' }}
+                                            itemStyle={{ color: '#fff' }}
+                                            labelStyle={{ color: '#fff' }}
+                                        />
                                         <Line
                                             type="monotone"
                                             dataKey="inertia"

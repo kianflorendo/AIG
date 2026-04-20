@@ -143,8 +143,9 @@ export function ProbabilityDemo() {
                             <XAxis dataKey="x" />
                             <YAxis />
                             <Tooltip
-                                contentStyle={{ backgroundColor: 'var(--card)', borderColor: 'var(--border)' }}
-                                itemStyle={{ color: 'var(--foreground)' }}
+                                contentStyle={{ backgroundColor: 'rgba(15, 23, 42, 0.9)', borderColor: 'rgba(136, 132, 216, 0.5)', borderRadius: 8, color: '#fff' }}
+                                itemStyle={{ color: '#fff' }}
+                                labelStyle={{ color: '#fff' }}
                             />
                             <Area
                                 type="monotone"

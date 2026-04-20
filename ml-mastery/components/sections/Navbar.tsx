@@ -2,9 +2,10 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetClose, SheetTitle } from "@/components/ui/sheet";
-import { Menu, X } from "lucide-react";
+import { Menu, X, ChevronRight, Sparkles } from "lucide-react";
 import { MLLogo } from "@/components/ui/MLLogo";
 import { cn } from "@/lib/utils";
 
@@ -96,26 +97,23 @@ export function Navbar() {
                                 <span className="sr-only">Toggle menu</span>
                             </Button>
                         </SheetTrigger>
-                        <SheetContent side="right" className="w-[300px] sm:w-[400px]">
-                            <div className="flex flex-col gap-6 mt-6">
+                        <SheetContent side="right" className="w-[300px] sm:w-[400px] flex flex-col items-center justify-center border-l top-0 h-full border-white/10 bg-slate-950/95 backdrop-blur-xl">
+                            <div className="flex flex-col items-center gap-8 w-full max-w-[260px]">
                                 <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
                                 <Link
                                     href="/"
-                                    className="flex items-center gap-2 mb-4"
+                                    className="flex justify-center w-full mb-6 transition-transform hover:scale-105"
                                     onClick={() => setIsOpen(false)}
                                 >
-                                    <MLLogo size={30} />
-                                    <span className="text-xl font-bold">
-                                        <NavbarColoredText text="ML/AI" />
-                                    </span>
+                                    <Image src="/Data & ML.webp" alt="Data & ML" width={180} height={52} className="object-contain" priority />
                                 </Link>
 
-                                <div className="flex flex-col gap-4">
+                                <div className="flex flex-col gap-3 w-full text-center">
                                     {navLinks.map((link) => (
                                         <Link
                                             key={link.name}
                                             href={link.href}
-                                            className="text-lg font-medium text-foreground/80 hover:text-primary transition-colors py-2 border-b border-border/50"
+                                            className="group flex flex-col items-center justify-center text-xl font-medium text-slate-300 hover:text-white transition-all py-3 px-4 rounded-3xl hover:bg-white/5 border border-transparent hover:border-white/10"
                                             onClick={() => setIsOpen(false)}
                                         >
                                             {link.name}
@@ -123,7 +121,10 @@ export function Navbar() {
                                     ))}
                                 </div>
 
-                                <Button className="w-full mt-4 rounded-full" size="lg">
+                                <Button 
+                                    className="w-full mt-4 rounded-full py-7 text-xl font-semibold bg-[#4285F4] hover:bg-[#3b77db] text-white shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all hover:scale-[1.03] group" 
+                                >
+                                    <Sparkles className="w-6 h-6 mr-2 group-hover:animate-pulse text-[#FBBC05]" />
                                     Start Learning
                                 </Button>
                             </div>
